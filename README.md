@@ -1,5 +1,7 @@
 # WarungPOS
 
+Link Publish Web: https://warung-pos-rk.vercel.app
+
 Sistem Kasir Pintar Sederhana untuk UMKM dan Warung. Dibangun dengan fokus pada kemudahan penggunaan, kecepatan transaksi, dan tanpa perlu instalasi backend rumit. Sangat cocok digunakan untuk digitalisasi warung kelontong sederhana hingga menengah.
 
 ---
